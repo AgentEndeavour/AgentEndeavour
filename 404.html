@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Agent Endeavour</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <script>
+    /* Set theme before paint to avoid a flash. Respects saved choice, then system preference. */
+    (function () {
+      try {
+        var t = localStorage.getItem("ae-theme");
+        if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .nf {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      padding: var(--space-6);
+    }
+    .nf__code {
+      font-family: var(--font-display);
+      font-size: clamp(5rem, 18vw, 11rem);
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: var(--space-4);
+    }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <div class="bg-orbs" aria-hidden="true"></div>
+    <div>
+      <div class="nf__code gradient-text">404</div>
+      <h1>This agent wandered off-task</h1>
+      <p class="lead" style="max-width:440px;margin-inline:auto;">The page you&rsquo;re looking for doesn&rsquo;t exist or has moved. Let&rsquo;s get you back on track.</p>
+      <div class="cta__actions" style="margin-top: var(--space-6);">
+        <a class="btn btn--primary btn--lg" href="index.html">Back to home</a>
+        <a class="btn btn--ghost btn--lg" href="docs/">Read the docs</a>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

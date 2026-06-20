@@ -1,0 +1,14 @@
+# Build tool dependencies
+tools/node_modules/
+node_modules/
+
+# Generated documentation (built from the RakullPublicDoc submodule by tools/)
+# CI rebuilds this on every push; build locally to preview (see README).
+docs/
+
+# Assembled site output (created by CI / local Pages builds)
+_site/
+
+# Logs / OS noise
+*.log
+.DS_Store

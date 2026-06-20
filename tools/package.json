@@ -1,0 +1,14 @@
+{
+  "name": "agent-endeavour-docs-build",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Transforms the RakullPublicDoc (Mintlify MDX) submodule into themed static HTML under docs/.",
+  "scripts": {
+    "build": "node build-docs.mjs",
+    "check": "node build-docs.mjs --check"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}

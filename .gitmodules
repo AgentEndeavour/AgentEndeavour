@@ -1,0 +1,3 @@
+[submodule "vendor/RakullPublicDoc"]
+	path = vendor/RakullPublicDoc
+	url = https://github.com/AgentEndeavour/RakullPublicDoc.git

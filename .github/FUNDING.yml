@@ -1,0 +1,7 @@
+# Enables the "Sponsor" button on the GitHub repository.
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+github: [AgentEndeavour]
+# patreon: your-handle
+# open_collective: your-collective
+# ko_fi: your-handle
+# custom: ["https://agentendeavour.dev/sponsors"]
